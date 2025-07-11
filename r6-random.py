@@ -1,5 +1,6 @@
 import random
 import json
+import sys
 
 
 def read_operators():
@@ -55,14 +56,22 @@ def pick_random(type, player, operators):
     return picked, operators
 
 
-def main():
+def main(arg):
     operators = read_operators()
-    matt_attacker, operators = pick_random(type = 'attacker', player = 'matt', operators = operators)
-    matt_defender, operators = pick_random(type = 'defender', player = 'matt', operators = operators)
-    jordan_attacker, operators = pick_random(type = 'attacker', player = 'jordan', operators = operators)
-    jordan_defender, operators = pick_random(type = 'defender', player = 'jordan', operators = operators)
+
+    if (arg.lower() == 'd'):
+        matt_attacker = ''
+        jordan_attacker = ''
+        matt_defender, operators = pick_random(type = 'defender', player = 'matt', operators = operators)
+        jordan_defender, operators = pick_random(type = 'defender', player = 'jordan', operators = operators)
+    else:
+        matt_defender = ''
+        jordan_defender =''
+        matt_attacker, operators = pick_random(type = 'attacker', player = 'matt', operators = operators)
+        jordan_attacker, operators = pick_random(type = 'attacker', player = 'jordan', operators = operators)
+    
     print('M/A = {:<20} M/D = {:<20}\nJ/A = {:<20} J/D = {:<20}'.format(matt_attacker, matt_defender, jordan_attacker, jordan_defender))
     write_operators(operators)
 
 if (__name__ == '__main__'):
-    main()
+    main(sys.argv[1])
