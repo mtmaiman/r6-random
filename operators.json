@@ -35,11 +35,11 @@
         },
         "Brava": {
             "matt": {
-                "unlocked": false,
+                "unlocked": true,
                 "recent": 0
             },
             "jordan": {
-                "unlocked": false,
+                "unlocked": true,
                 "recent": 0
             },
             "picked": false
@@ -68,7 +68,7 @@
         },
         "Osa": {
             "matt": {
-                "unlocked": false,
+                "unlocked": true,
                 "recent": 0
             },
             "jordan": {
@@ -406,18 +406,18 @@
                 "recent": 0
             },
             "picked": false
+        },
+        "Rauora": {
+            "matt": {
+                "unlocked": false,
+                "recent": 0
+            },
+            "jordan": {
+                "unlocked": true,
+                "recent": 0
+            },
+            "picked": false
         }
-    },
-    "Rauora": {
-        "matt": {
-            "unlocked": false,
-            "recent": 0
-        },
-        "jordan": {
-            "unlocked": true,
-            "recent": 0
-        },
-        "picked": false
     },
     "defenders": {
         "Sentry": {
@@ -510,11 +510,11 @@
         },
         "Melusi": {
             "matt": {
-                "unlocked": false,
+                "unlocked": true,
                 "recent": 0
             },
             "jordan": {
-                "unlocked": false,
+                "unlocked": true,
                 "recent": 0
             },
             "picked": false
