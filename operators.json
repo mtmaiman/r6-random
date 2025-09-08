@@ -47,7 +47,7 @@
         "Grim": {
             "matt": {
                 "unlocked": true,
-                "recent": 2
+                "recent": 0
             },
             "jordan": {
                 "unlocked": false,
@@ -79,7 +79,7 @@
         },
         "Flores": {
             "matt": {
-                "unlocked": false,
+                "unlocked": true,
                 "recent": 0
             },
             "jordan": {
@@ -102,7 +102,7 @@
         "Ace": {
             "matt": {
                 "unlocked": true,
-                "recent": 1
+                "recent": 0
             },
             "jordan": {
                 "unlocked": true,
@@ -150,7 +150,7 @@
             },
             "jordan": {
                 "unlocked": true,
-                "recent": 2
+                "recent": 0
             },
             "picked": false
         },
@@ -260,7 +260,7 @@
             },
             "jordan": {
                 "unlocked": true,
-                "recent": 0
+                "recent": 1
             },
             "picked": false
         },
@@ -322,7 +322,7 @@
         "Ash": {
             "matt": {
                 "unlocked": true,
-                "recent": 0
+                "recent": 1
             },
             "jordan": {
                 "unlocked": true,
@@ -337,7 +337,7 @@
             },
             "jordan": {
                 "unlocked": true,
-                "recent": 1
+                "recent": 0
             },
             "picked": false
         },
@@ -355,7 +355,7 @@
         "Twitch": {
             "matt": {
                 "unlocked": true,
-                "recent": 0
+                "recent": 2
             },
             "jordan": {
                 "unlocked": true,
@@ -370,7 +370,7 @@
             },
             "jordan": {
                 "unlocked": true,
-                "recent": 0
+                "recent": 2
             },
             "picked": false
         },
@@ -448,7 +448,7 @@
                 "recent": 0
             },
             "jordan": {
-                "unlocked": false,
+                "unlocked": true,
                 "recent": 0
             },
             "picked": false
@@ -504,7 +504,7 @@
             },
             "jordan": {
                 "unlocked": true,
-                "recent": 2
+                "recent": 0
             },
             "picked": false
         },
@@ -533,7 +533,7 @@
         "Wamai": {
             "matt": {
                 "unlocked": true,
-                "recent": 0
+                "recent": 2
             },
             "jordan": {
                 "unlocked": false,
@@ -665,7 +665,7 @@
         "Echo": {
             "matt": {
                 "unlocked": true,
-                "recent": 0
+                "recent": 1
             },
             "jordan": {
                 "unlocked": true,
@@ -698,7 +698,7 @@
         "Frost": {
             "matt": {
                 "unlocked": true,
-                "recent": 2
+                "recent": 0
             },
             "jordan": {
                 "unlocked": true,
@@ -757,7 +757,7 @@
             },
             "jordan": {
                 "unlocked": true,
-                "recent": 0
+                "recent": 2
             },
             "picked": false
         },
@@ -768,7 +768,7 @@
             },
             "jordan": {
                 "unlocked": true,
-                "recent": 0
+                "recent": 1
             },
             "picked": false
         },
@@ -779,7 +779,7 @@
             },
             "jordan": {
                 "unlocked": true,
-                "recent": 1
+                "recent": 0
             },
             "picked": false
         },
@@ -797,7 +797,7 @@
         "Tachanka": {
             "matt": {
                 "unlocked": true,
-                "recent": 1
+                "recent": 0
             },
             "jordan": {
                 "unlocked": true,
@@ -826,6 +826,16 @@
                 "recent": 0
             },
             "picked": false
+        }
+    },
+    "Denari": {
+        "matt": {
+            "unlocked": false,
+            "recent": 0
+        },
+        "jordan": {
+            "unlocked": false,
+            "recent": 0
         }
     }
 }
