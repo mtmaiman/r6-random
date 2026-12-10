@@ -1,0 +1,778 @@
+{
+    "version": 2,
+    "attackers": {
+        "Striker": {
+            "primaries": {
+                "m4": 80,
+                "m249 (lmg)": 10,
+                "sr-25 (dmr)": 10
+            },
+            "secondaries": {
+                "5.7 usg": 80,
+                "ita12s (shotgun)": 20
+            }
+        },
+        "Deimos": {
+            "primaries": {
+                "ar-15.50 (dmr)": 20,
+                "m4": 80
+            },
+            "secondaries": {
+                ".44 vendetta": 1
+            }
+        },
+        "Ram": {
+            "primaries": {
+                "r4-c": 80,
+                "lmg-e (lmg)": 20
+            },
+            "secondaries": {
+                "mk1 9mm": 1
+            }
+        },
+        "Brava": {
+            "primaries": {
+                "para-308": 80,
+                "camrs (dmr)": 20
+            },
+            "secondaries": {
+                "super shorty (shotgun)": 20,
+                "usp40": 80
+            }
+        },
+        "Grim": {
+            "primaries": {
+                "552 commando": 80,
+                "sg-cqb (shotgun)": 20
+            },
+            "secondaries": {
+                "p229": 80,
+                "bailiff 410 (shotgun)": 20
+            }
+        },
+        "Sens": {
+            "primaries": {
+                "pof-9": 80,
+                "417 (dmr)": 20
+            },
+            "secondaries": {
+                "sdp 9mm": 1,
+                "gonne-6": 1
+            }
+        },
+        "Osa": {
+            "primaries": {
+                "556xl": 1,
+                "pdw9": 1
+            },
+            "secondaries": {
+                "pmm": 1
+            }
+        },
+        "Flores": {
+            "primaries": {
+                "ar33": 80,
+                "sr-25 (dmr)": 20
+            },
+            "secondaries": {
+                "gsh-18": 1
+            }
+        },
+        "Zero": {
+            "primaries": {
+                "sc3000k": 1,
+                "mp7": 1
+            },
+            "secondaries": {
+                "5.7 usg": 1,
+                "gonne-6": 1
+            }
+        },
+        "Ace": {
+            "primaries": {
+                "ak-12": 80,
+                "m1014 (shotgun)": 20
+            },
+            "secondaries": {
+                "p9": 1
+            }
+        },
+        "Iana": {
+            "primaries": {
+                "arx200": 1,
+                "g36c": 1
+            },
+            "secondaries": {
+                "mk1 9mm": 1,
+                "gonne-6": 1
+            }
+        },
+        "Kali": {
+            "primaries": {
+                "csrx 300 (dmr)": 1
+            },
+            "secondaries": {
+                "c75 auto": 1,
+                "spsmg9": 1,
+                "p226 mk25": 1
+            }
+        },
+        "Amaru": {
+            "primaries": {
+                "g8a1 (lmg)": 1,
+                "supernova (shotgun)": 1
+            },
+            "secondaries": {
+                "ita12s (shotgun)": 20,
+                "smg-11": 40,
+                "gonne-6": 40
+            }
+        },
+        "Nokk": {
+            "primaries": {
+                "fmg-9": 80,
+                "six12 sd (shotgun)": 20
+            },
+            "secondaries": {
+                "5.7 usg": 1,
+                "d-50": 1
+            }
+        },
+        "Gridlock": {
+            "primaries": {
+                "f90": 80,
+                "m249 saw (lmg)": 20
+            },
+            "secondaries": {
+                "super shorty (shotgun)": 20,
+                "sdp 9mm": 40,
+                "gonne-6": 40
+            }
+        },
+        "Nomad": {
+            "primaries": {
+                "ak-74m": 1,
+                "arx200": 1
+            },
+            "secondaries": {
+                ".44 mag semi-auto": 1,
+                "prb92": 1
+            }
+        },
+        "Maverick": {
+            "primaries": {
+                "ar-15.50 (dmr)": 20,
+                "m4": 80
+            },
+            "secondaries": {
+                "1911 tacops": 1
+            }
+        },
+        "Lion": {
+            "primaries": {
+                "v308": 80,
+                "417 (dmr)": 10,
+                "sg-cqb (shotgun)": 10
+            },
+            "secondaries": {
+                "p9": 1,
+                "lfp586": 1
+            }
+        },
+        "Finka": {
+            "primaries": {
+                "spear .308": 80,
+                "6p41 (lmg)": 10,
+                "sasg-12 (shotgun)": 10
+            },
+            "secondaries": {
+                "pmm": 1,
+                "gsh-18": 1
+            }
+        },
+        "Dokkaebi": {
+            "primaries": {
+                "mk 14 ebr (dmr)": 1,
+                "bosg.12.2 (shotgun)": 1
+            },
+            "secondaries": {
+                "smg-12": 1,
+                "c75 auto": 1,
+                "gonne-6": 1
+            }
+        },
+        "Zofia": {
+            "primaries": {
+                "lmg-e (lmg)": 20,
+                "m762": 80
+            },
+            "secondaries": {
+                "rg15": 1
+            }
+        },
+        "Ying": {
+            "primaries": {
+                "t-95 lsw (lmg)": 1,
+                "six12 (shotgun)": 1
+            },
+            "secondaries": {
+                "q-929": 1
+            }
+        },
+        "Jackal": {
+            "primaries": {
+                "c7e": 40,
+                "pdw9": 40,
+                "ita12l (shotgun)": 20
+            },
+            "secondaries": {
+                "ita12s (shotgun)": 20,
+                "usp40": 80
+            }
+        },
+        "Hibana": {
+            "primaries": {
+                "type-89": 80,
+                "supernova (shotgun)": 10,
+                "pmr90a2 (dmr)": 10
+            },
+            "secondaries": {
+                "bearing 9": 1,
+                "p229": 1
+            }
+        },
+        "Capitao": {
+            "primaries": {
+                "para-308": 80,
+                "m249 (lmg)": 10,
+                "pmr90a2 (dmr)": 10
+            },
+            "secondaries": {
+                "prb92": 1,
+                "gonne-6": 1
+            }
+        },
+        "Blackbeard": {
+            "primaries": {
+                "mk17 cqb": 80,
+                "sr-25 (dmr)": 20
+            },
+            "secondaries": {
+                "d-50": 1
+            }
+        },
+        "Buck": {
+            "primaries": {
+                "c8-sfw": 80,
+                "camrs (dmr)": 20
+            },
+            "secondaries": {
+                "mk1 9mm": 1,
+                "gonne-6": 1
+            }
+        },
+        "Sledge": {
+            "primaries": {
+                "l85a2": 80,
+                "m590a1 (shotgun)": 20
+            },
+            "secondaries": {
+                "p226 mk25": 1
+            }
+        },
+        "Thatcher": {
+            "primaries": {
+                "l85a2": 40,
+                "ar33": 40,
+                "pmr980a (dmr)": 10,
+                "m590a1 (shotgun)": 10
+            },
+            "secondaries": {
+                "p226 mk25": 1
+            }
+        },
+        "Ash": {
+            "primaries": {
+                "g36c": 1,
+                "r4-c": 1
+            },
+            "secondaries": {
+                "5.7 usg": 1,
+                "m45 meusoc": 1
+            }
+        },
+        "Thermite": {
+            "primaries": {
+                "556xl": 80,
+                "m1014 (shotgun)": 20
+            },
+            "secondaries": {
+                "m45 meusoc": 40,
+                "5.7 usg": 40,
+                "ita12s (shotgun)": 20
+            }
+        },
+        "Montagne": {
+            "primaries": {
+                "le roc (shield)": 1
+            },
+            "secondaries": {
+                "p9": 1,
+                "lfp586": 1
+            }
+        },
+        "Twitch": {
+            "primaries": {
+                "f2": 80,
+                "417 (dmr)": 10,
+                "sg-cqb (shotgun)": 10
+            },
+            "secondaries": {
+                "p9": 1,
+                "lfp586": 1
+            }
+        },
+        "Blitz": {
+            "primaries": {
+                "g52-tactical (shield)": 1
+            },
+            "secondaries": {
+                "p12": 1
+            }
+        },
+        "IQ": {
+            "primaries": {
+                "aug a2": 40,
+                "552 commando": 40,
+                "g8a1 (lmg)": 20
+            },
+            "secondaries": {
+                "p12": 1
+            }
+        },
+        "Fuze": {
+            "primaries": {
+                "ak-12": 80,
+                "6p41 (lmg)": 10,
+                "ballistic (shield)": 10
+            },
+            "secondaries": {
+                "pmm": 1,
+                "gsh-18": 1
+            }
+        },
+        "Glaz": {
+            "primaries": {
+                "ots-03 (dmr)": 1
+            },
+            "secondaries": {
+                "pmm": 1,
+                "bearing 9": 1,
+                "gsh-18": 1
+            }
+        },
+        "Rauora": {
+            "primaries": {
+                "xk23": 80,
+                "417 (dmr)": 10,
+                "m249 (lmg)": 10
+            },
+            "secondaries": {
+                "reaper mk2": 1,
+                "gsh-18": 1
+            }
+        },
+        "Snake": {
+            "primaries": {
+                "f2": 80,
+                "pmr90a2 (dmr)": 20
+            },
+            "secondaries": {
+                "tacit .45": 1
+            }
+        }
+    },
+    "defenders": {
+        "Sentry": {
+            "primaries": {
+                "commando 9": 80,
+                "m870 (shotgun)": 10,
+                "tcsg12 (shotgun)": 10
+            },
+            "secondaries": {
+                "c75 auto": 80,
+                "super shorty (shotgun)": 20
+            }
+        },
+        "Tubarao": {
+            "primaries": {
+                "mpx": 80,
+                "ar-15.50 (dmr)": 20
+            },
+            "secondaries": {
+                "p226 mk25": 1
+            }
+        },
+        "Fenrir": {
+            "primaries": {
+                "mp7": 80,
+                "sasg-12 (shotgun)": 20
+            },
+            "secondaries": {
+                "bailiff 410 (shotgun)": 20,
+                "5.7 usg": 80
+            }
+        },
+        "Solis": {
+            "primaries": {
+                "p90": 80,
+                "ita12l (shotgun)": 20
+            },
+            "secondaries": {
+                "smg-11": 1
+            }
+        },
+        "Azami": {
+            "primaries": {
+                "9x19vsn": 80,
+                "acs12 (shotgun)": 20
+            },
+            "secondaries": {
+                "d-50": 1
+            }
+        },
+        "Thorn": {
+            "primaries": {
+                "uzk50gi": 80,
+                "m870 (shotgun)": 20
+            },
+            "secondaries": {
+                "1911 tacops": 1,
+                "c75 auto": 1
+            }
+        },
+        "Thunderbird": {
+            "primaries": {
+                "spear .308": 80,
+                "spas-15 (shotgun)": 20
+            },
+            "secondaries": {
+                "bearing 9": 1,
+                "q-929": 1
+            }
+        },
+        "Aruni": {
+            "primaries": {
+                "p10 roni": 80,
+                "mk 14 ebr (dmr)": 20
+            },
+            "secondaries": {
+                "prb92": 1
+            }
+        },
+        "Melusi": {
+            "primaries": {
+                "mp5": 80,
+                "super 90 (shotgun)": 20
+            },
+            "secondaries": {
+                "rg15": 1
+            }
+        },
+        "Oryx": {
+            "primaries": {
+                "t-5 smg": 80,
+                "spas-12 (shotgun)": 20
+            },
+            "secondaries": {
+                "bailiff 410 (shotgun)": 20,
+                "usp40": 80
+            }
+        },
+        "Wamai": {
+            "primaries": {
+                "aug a2": 1,
+                "mp5k": 1
+            },
+            "secondaries": {
+                "keratos .357": 1,
+                "p12": 1
+            }
+        },
+        "Goyo": {
+            "primaries": {
+                "vector .45 acp": 80,
+                "tcsg12 (shotgun)": 20
+            },
+            "secondaries": {
+                "p229": 1
+            }
+        },
+        "Warden": {
+            "primaries": {
+                "m590a1 (shotgun)": 20,
+                "mpx": 80
+            },
+            "secondaries": {
+                "p-10c": 1,
+                "smg-12": 1
+            }
+        },
+        "Mozzie": {
+            "primaries": {
+                "commando 9": 1,
+                "p10 roni": 1
+            },
+            "secondaries": {
+                "sdp 9mm": 1
+            }
+        },
+        "Kaid": {
+            "primaries": {
+                "aug a3": 80,
+                "tcsg12 (shotgun)": 20
+            },
+            "secondaries": {
+                ".44 mag semi-auto": 1,
+                "lfp586": 1
+            }
+        },
+        "Clash": {
+            "primaries": {
+                "cce (shield)": 1
+            },
+            "secondaries": {
+                "super shorty (shotgun)": 20,
+                "spsmg9": 40,
+                "p-10c": 40
+            }
+        },
+        "Maestro": {
+            "primaries": {
+                "alda 5.56 (lmg)": 1,
+                "acs12 (shotgun)": 1
+            },
+            "secondaries": {
+                "bailiff 410 (shotgun)": 20,
+                "keratos .357": 80
+            }
+        },
+        "Alibi": {
+            "primaries": {
+                "mx4 storm": 80,
+                "acs12 (shotgun)": 20
+            },
+            "secondaries": {
+                "keratos .357": 80,
+                "bailiff 410 (shotgun)": 20
+            }
+        },
+        "Vigil": {
+            "primaries": {
+                "k1a": 80,
+                "bosg.12.2 (shotgun)": 20
+            },
+            "secondaries": {
+                "c75 auto": 1,
+                "smg-12": 1
+            }
+        },
+        "Ela": {
+            "primaries": {
+                "scorpion evo 3 a1": 80,
+                "fo-12 (shotgun)": 20
+            },
+            "secondaries": {
+                "rg15": 1
+            }
+        },
+        "Lesion": {
+            "primaries": {
+                "six12 sd (shotgun)": 20,
+                "t-5 smg": 80
+            },
+            "secondaries": {
+                "q-929": 1
+            }
+        },
+        "Mira": {
+            "primaries": {
+                "vector .45 acp": 80,
+                "ita12l (shotgun)": 20
+            },
+            "secondaries": {
+                "ita12s (shotgun)": 20,
+                "usp40": 80
+            }
+        },
+        "Echo": {
+            "primaries": {
+                "supernova (shotgun)": 20,
+                "mp5sd": 80
+            },
+            "secondaries": {
+                "p229": 1,
+                "bearing 9": 1
+            }
+        },
+        "Caveira": {
+            "primaries": {
+                "m12": 80,
+                "spas-15 (shotgun)": 20
+            },
+            "secondaries": {
+                "luison": 1
+            }
+        },
+        "Valkyrie": {
+            "primaries": {
+                "mpx": 80,
+                "spas-12 (shotgun)": 20
+            },
+            "secondaries": {
+                "d-50": 80,
+                "glaive-12 (shotgun)": 20
+            }
+        },
+        "Frost": {
+            "primaries": {
+                "9mm c1": 80,
+                "super 90 (shotgun)": 20
+            },
+            "secondaries": {
+                "mk1 9mm": 80,
+                "ita12s (shotgun)": 20
+            }
+        },
+        "Mute": {
+            "primaries": {
+                "mp5k": 80,
+                "m590a1 (shotgun)": 20
+            },
+            "secondaries": {
+                "p226 mk25": 1,
+                "smg-11": 1
+            }
+        },
+        "Smoke": {
+            "primaries": {
+                "fmg-9": 80,
+                "m590a1 (shotgun)": 20
+            },
+            "secondaries": {
+                "p226 mk25": 1,
+                "smg-11": 1
+            }
+        },
+        "Castle": {
+            "primaries": {
+                "ump45": 80,
+                "m1014 (shotgun)": 20
+            },
+            "secondaries": {
+                "5.7 usg": 80,
+                "super shorty (shotgun)": 20
+            }
+        },
+        "Pulse": {
+            "primaries": {
+                "ump45": 80,
+                "m1014 (shotgun)": 20
+            },
+            "secondaries": {
+                "5.7 usg": 1,
+                "m45 meusoc": 1
+            }
+        },
+        "Doc": {
+            "primaries": {
+                "mp5": 40,
+                "p90": 40,
+                "sg-cqb (shotgun)": 20
+            },
+            "secondaries": {
+                "p9": 40,
+                "lfp586": 40,
+                "bailiff 410 (shotgun)": 20
+            }
+        },
+        "Rook": {
+            "primaries": {
+                "mp5": 40,
+                "p90": 40,
+                "sg-cqb (shotgun)": 20
+            },
+            "secondaries": {
+                "p9": 1,
+                "lfp586": 1
+            }
+        },
+        "Jager": {
+            "primaries": {
+                "416-c carbine": 80,
+                "m870 (shotgun)": 20
+            },
+            "secondaries": {
+                "p12": 1
+            }
+        },
+        "Bandit": {
+            "primaries": {
+                "mp7": 80,
+                "m870 (shotgun)": 20
+            },
+            "secondaries": {
+                "p12": 1
+            }
+        },
+        "Tachanka": {
+            "primaries": {
+                "dp27 (lmg)": 20,
+                "9x19vsn": 80
+            },
+            "secondaries": {
+                "pmm": 1,
+                "gsh-18": 1,
+                "bearing 9": 1
+            }
+        },
+        "Kapkan": {
+            "primaries": {
+                "9x19vsn": 80,
+                "sasg-12 (shotgun)": 20
+            },
+            "secondaries": {
+                "pmm": 1,
+                "gsh-18": 1
+            }
+        },
+        "Skopos": {
+            "primaries": {
+                "pcx-33": 1
+            },
+            "secondaries": {
+                "p229": 1
+            }
+        },
+        "Denari": {
+            "primaries": {
+                "scorpion evo 3 a1": 50,
+                "fmg-9": 50
+            },
+            "secondaries": {
+                "glaive-12 (shotgun)": 20,
+                "p226 mk25": 80
+            }
+        },
+        "Noor": {
+            "primaries": {
+                "commando 9": 80,
+                "alda 5.56 (lmg)": 20
+            },
+            "secondaries": {
+                "1911 tacops": 80,
+                "bailiff 410 (shotgun)": 20
+            }
+        }
+    }
+}
